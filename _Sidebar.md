@@ -16,7 +16,7 @@
 
   </ul>
 
-<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Dayily-Scrum">Daily Scrum</a></h2>
+<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Dayily-Scrum">☀️ Daily Scrum</a></h2>
 <details>
 <summary> 🤗 1주차</summary>
 <div markdown="1">
