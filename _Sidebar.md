@@ -1,14 +1,17 @@
-<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki">🏠 HOME</h1>
+<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki">🏠 HOME</h2>
 
-<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Back-end">BE</h1>
+<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Back-end">BE</h2>
   <ul>
 
   </ul>
-<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Front-end">FE</h1>
-  <ul>
-
+<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Front-end">FE</h2>
+  <ui>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/FE-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0">Ground Rule</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/FE-Coding-Convention">Coding Convention</li>
   </ul>
-<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS">iOS</h1>
+
+
+<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS">iOS</h2>
   <ul>
 
   </ul>
