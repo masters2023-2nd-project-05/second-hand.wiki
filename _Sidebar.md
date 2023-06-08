@@ -22,6 +22,8 @@
 <div markdown="1">
 <ul>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.07">2023.06.07</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.08">2023.06.08</a></li>
+
 </ul>
 </div>
 <div markdown="2">
