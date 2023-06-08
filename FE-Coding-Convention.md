@@ -1,5 +1,3 @@
-# **FE Coding Convention**
-
 ## CSS Style Guide
 
 - 초기파일 : styled-normalize
