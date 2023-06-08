@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki">🏠HOME</h1>
+<h1><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki">🏠 HOME</h1>
 
 <h1><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Back-end">BE</h1>
   <ul>
