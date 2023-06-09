@@ -274,4 +274,4 @@ TODO(name): contents
 - children이 불필요할 땐 셀프클로징 태그를 사용합니다.
 - export 방식은 default 를 사용합니다.
 - imort는 절대경로를 사용합니다.
-- 코드선언순서는 interface - tsx -defaultProps - style 로 선언합니다.
+- 코드선언순서는 interface - tsx - style 로 선언합니다.
