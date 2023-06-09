@@ -2,8 +2,8 @@
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Back-end">BE</h2>
   <ul>
-    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-infrastructure">인프라설계</li>
-    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-domain">인프라설계</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-infrastructure">인프라 설계</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-domain">도메인 설계</li>
     <li><a href="https://second-hand-team5.notion.site/API-05a5c9b2f7b94920bcc060d6cd4ac080?pvs=4">API설계</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/DB-%EB%AA%A8%EB%8D%B8%EB%A7%81">DB모델링</li>
   </ul>
