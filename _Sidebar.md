@@ -2,19 +2,21 @@
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Back-end">BE</h2>
   <ul>
-
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/">인프라설계</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/">API설계</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/">DB모델링</li>
   </ul>
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Front-end">FE</h2>
-  <ui>
+  <ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/FE-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0">Ground Rule</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/FE-Coding-Convention">Coding Convention</li>
-  </ul>
-
+</ul>
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS">iOS</h2>
   <ul>
-
-  </ul>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/"></li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/"></li>
+</ul>
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Dayily-Scrum">☀️ Daily Scrum</a></h2>
 <details>
