@@ -11,6 +11,7 @@
   <ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/FE-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0">Ground Rule</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/FE-Coding-Convention">Coding Convention</li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Directory-structure">Directory structure</li>
 </ul>
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS">iOS</h2>
