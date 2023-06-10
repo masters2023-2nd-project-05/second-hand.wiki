@@ -1,6 +1,6 @@
 # Second-hand Team 05
 
-<p align="center"><img src="https://github.com/masters2023-2nd-project-05/second-hand/assets/107349637/a9b41627-4e9c-4efd-8435-3366f50e17e8" width=400></p>
+<p align="center"><img src="https://github.com/masters2023-2nd-project-05/second-hand/assets/107349637/2f955142-d3db-466d-bd82-4bf5c804af00" width=400></p>
 
 # 팀원소개
 
