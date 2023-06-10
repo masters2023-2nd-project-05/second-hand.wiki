@@ -21,9 +21,9 @@
 </ul>
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Dayily-Scrum">☀️ Daily Scrum</a></h2>
-  <details>
+<details>
 <summary>1st week</summary>
-<div markdown="1">
+<div markdown="2">
 <ul>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.07">2023.06.07</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.08">2023.06.08</a></li>
@@ -32,15 +32,28 @@
 </div>
 </details>
 
-  <details>
+<details>
 <summary>2st week</summary>
-<div markdown="1">
+<div markdown="2">
 <ul>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.12">2023.06.12</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.13">2023.06.13</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.14">2023.06.14</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.15">2023.06.15</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.16">2023.06.16</a></li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>3st week</summary>
+<div markdown="2">
+<ul>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.19">2023.06.19</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.20">2023.06.20</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.21">2023.06.21</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.22">2023.06.22</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.23">2023.06.23</a></li>
 </ul>
 </div>
 </details>
