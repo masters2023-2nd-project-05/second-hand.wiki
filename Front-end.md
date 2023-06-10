@@ -1,6 +1,6 @@
 ## Team 05 - Front end
 
-|Lily[FE]|NANII[FE]|
+|Lily|NANII|
 |:--:|:--:|
 |<img src="https://avatars.githubusercontent.com/u/88878874?v=4" alt="릴리" width="120" height="120">|<img src="https://avatars.githubusercontent.com/u/107349637?v=4" alt="나니" width="120" height="120">|
 | [ahnlook](https://github.com/ahnlook) | [bread1022](https://github.com/bread1022) |
