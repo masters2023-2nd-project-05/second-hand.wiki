@@ -21,7 +21,7 @@
 </ul>
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Dayily-Scrum">☀️ Daily Scrum</a></h2>
-<details>
+  <details>
 <summary>1st week</summary>
 <div markdown="1">
 <ul>
@@ -32,7 +32,7 @@
 </div>
 </details>
 
-<details>
+  <details>
 <summary>2st week</summary>
 <div markdown="1">
 <ul>
