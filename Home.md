@@ -4,7 +4,7 @@
 
 # 팀원소개
 
-|Lily[FE]|NANII[FE]|이린[BE]|Dewey[BE]|울버린[iOS]|Haena[iOS]|
+|Lily[FE]|Nanii[FE]|이린[BE]|Dewey[BE]|울버린[iOS]|Haena[iOS]|
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |<img src="https://avatars.githubusercontent.com/u/88878874?v=4" alt="릴리" width="120" height="120">|<img src="https://avatars.githubusercontent.com/u/107349637?v=4" alt="나니" width="120" height="120">|<img src="https://avatars.githubusercontent.com/u/103120173?v=4" alt="이린" width="120" height="120">|<img src="https://avatars.githubusercontent.com/u/115435482?v=4" alt="듀이" width="120" height="120">|<img src="https://avatars.githubusercontent.com/u/88966578?v=4" alt="울버린" width="120" height="120">|<img src="https://avatars.githubusercontent.com/u/97685264?v=4" alt="해나" width="120" height="120">|
 | [ahnlook](https://github.com/ahnlook) | [bread1022](https://github.com/bread1022) | [new-pow](https://github.com/new-pow) | [Dewey](https://github.com/jaea-kim) | [HG-SONG](https://github.com/HG-SONG) | [boriiiborii](https://github.com/boriiiborii) |
