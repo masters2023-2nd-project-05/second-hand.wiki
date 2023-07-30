@@ -74,10 +74,8 @@
 <div markdown="2">
 <ul>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.11">2023.07.11</a></li>
-<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.12">2023.07.12</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.13">2023.07.13</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.14">2023.07.14</a></li>
-<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.15">2023.07.15</a></li>
 </ul>
 </div>
 </details>
