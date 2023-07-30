@@ -64,9 +64,46 @@
 <ul>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.26">2023.06.26</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.27">2023.06.27</a></li>
-<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.28">2023.06.28</a></li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.29">2023.06.29</a></li>
-<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.06.30">2023.06.30</a></li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>5st week</summary>
+<div markdown="2">
+<ul>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.11">2023.07.11</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.12">2023.07.12</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.13">2023.07.13</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.14">2023.07.14</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.15">2023.07.15</a></li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>6st week</summary>
+<div markdown="2">
+<ul>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.17">2023.07.17</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.18">2023.07.18</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.19">2023.07.19</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.20">2023.07.20</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.21">2023.07.21</a></li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>7st week</summary>
+<div markdown="2">
+<ul>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.24">2023.07.24</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.25">2023.07.25</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.26">2023.07.26</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.27">2023.07.27</a></li>
+<li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/2023.07.28">2023.07.28</a></li>
 </ul>
 </div>
 </details>
