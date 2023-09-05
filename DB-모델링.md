@@ -1,6 +1,6 @@
 ## ERD
 ![image](https://github.com/masters2023-2nd-project-05/second-hand/assets/103120173/f5f6271e-933f-4bd0-a190-71845f05a35c)
-
+- 채팅 로그는 별도 DB에 저장합니다.
 
 ## 개념적 모델링
 
