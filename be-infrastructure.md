@@ -1,6 +1,6 @@
 # 인프라
 
-![image](https://github.com/masters2023-2nd-project-05/second-hand/assets/103120173/6587cdc3-358d-444c-a494-77af35586284)
+![image](https://github.com/masters2023-2nd-project-05/second-hand/assets/103120173/d9dc39bf-c21f-4138-bbf8-e27c3474afa0)
 
 
 ## 설계안
