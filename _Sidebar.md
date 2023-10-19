@@ -4,7 +4,7 @@
   <ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-infrastructure">인프라 설계</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-domain">도메인 설계</li>
-    <li><a href="https://second-hand-team5.notion.site/API-05a5c9b2f7b94920bcc060d6cd4ac080?pvs=4">API설계</li>
+    <li><a href="https://documenter.getpostman.com/view/27928775/2s9Y5Wy4Jc">API설계</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/DB-%EB%AA%A8%EB%8D%B8%EB%A7%81">DB모델링</li>
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/blogs">이슈사항</li>
   </ul>
