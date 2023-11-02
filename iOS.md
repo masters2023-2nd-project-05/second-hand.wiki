@@ -25,7 +25,7 @@
   <img src="https://github.com/masters2023-2nd-project-05/second-hand/assets/88966578/7c10517d-0e72-4c09-8de8-cc4a0fffedea" alt="Project Screenshot">
 </p>
 
-<p align="center">우리의 프로젝트는 주로 학습과 경험을 목적으로 개발된 중고 물품 거래 플랫폼 어플리케이션입니다. </p>
+<p align="center">이 프로젝트는 주로 학습과 경험을 목적으로 개발된 중고 물품 거래 플랫폼 어플리케이션입니다. </p>
 <p align="center">이 프로젝트는 지역 주민들 간의 중고 물품 거래를 쉽게 할 수 있게 돕는 것을 목표로 하며, 실전 프로젝트 경험과 기술 스킬을 향상시키는데 중점을 두고 있습니다.</p>
 
 # FEATURE LIST + TECH STACK
