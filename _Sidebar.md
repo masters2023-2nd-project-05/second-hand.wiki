@@ -23,7 +23,7 @@
       <ul>
         <li>홈 화면</li>
           <ul>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-Feature-list---Tech-stack">Sub-item 1</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/1.-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95-%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4">지역설정 드롭다운 메뉴</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-Feature-list---Tech-stack">Sub-item 2</li>
             <!-- Add more sub-items as needed -->
           </ul>
