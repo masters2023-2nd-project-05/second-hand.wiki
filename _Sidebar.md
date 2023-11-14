@@ -19,7 +19,8 @@
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS">iOS</h2>
   <ul>
-    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-Feature-list---Tech-stack">iOS Feature list + Tech stack</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/">APP structure</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-Feature-list---Tech-stack">Feature list + Tech stack</li>
       <ul>
         <li>홈 화면</li>
           <ul>
