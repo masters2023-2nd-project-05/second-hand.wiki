@@ -20,8 +20,18 @@
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS">iOS</h2>
   <ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-Feature-list---Tech-stack">iOS Feature list + Tech stack</li>
+      <ul>
+        <li>홈 화면</li>
+          <ul>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-Feature-list---Tech-stack">Sub-item 1</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-Feature-list---Tech-stack">Sub-item 2</li>
+            <!-- Add more sub-items as needed -->
+          </ul>
+        <li>판매내역</li>
+        <!-- Add more sub-items as needed -->
+      </ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/"></li>
-</ul>
+  </ul>
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Dayily-Scrum">☀️ Daily Scrum</a></h2>
 <details>
