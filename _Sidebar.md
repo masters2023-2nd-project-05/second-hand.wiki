@@ -17,7 +17,7 @@
 <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Directory-structure">Directory structure</li>
 </ul>
 
-<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS">iOS</h2>
+<h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-OVERVIEW">iOS</h2>
   <ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-OVERVIEW">Overview</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-App-structure">APP structure</li>
