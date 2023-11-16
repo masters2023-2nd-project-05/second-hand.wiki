@@ -6,6 +6,13 @@
 - Intrinsic content size
 
 ## ✒️ Description 
-- '뷰'에 대한 구현에 집중한 화면입니다. 화면내의 구역들을 기능별로 분리하여 유지보수성과 View간의 결합도를 낮추었습니다.
 
 <img width="427" alt="스크린샷 2023-11-16 오후 6 22 15" src="https://github.com/masters2023-2nd-project-05/second-hand/assets/88966578/225d5aba-bc4c-451c-a9c0-a1c78fab1431">
+
+- ↑ View에 대한 구현에 집중한 화면입니다. 화면내의 구역들을 기능별로 분리하여 유지보수성과 View간의 결합도를 낮추었습니다.
+
+<img width="252" alt="스크린샷 2023-11-16 오후 6 15 03" src="https://github.com/masters2023-2nd-project-05/second-hand/assets/88966578/83620039-2da9-4ada-92ab-04b77296356e">
+
+<img width="277" alt="스크린샷 2023-11-16 오후 6 51 05" src="https://github.com/masters2023-2nd-project-05/second-hand/assets/88966578/17f3cd97-0b11-423c-8f83-5fc9f8a5d0c6">
+
+- ↑ Intrinsic content size를 활용하여, 내부 subview들의 크기에 맞춰 상위 view의 크기가 동적으로 설정되고, TextSection의 Scrollable contentSize 역시 동적으로 조절됩니다. 
