@@ -32,7 +32,7 @@
           </ul>
         <li>판매내역</li>
         <ul>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/1.-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95-%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4">세그먼트 컨트롤</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%ED%8C%90%EB%A7%A4%EB%82%B4%EC%97%AD-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8-%EC%BB%A8%ED%8A%B8%EB%A1%A4">세그먼트 컨트롤</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0">더보기 버튼</li>
           </ul>
         <li>관심목록</li>
