@@ -25,7 +25,7 @@
       <ul>
         <li>홈 화면</li>
           <ul>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/1.-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95-%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4">지역설정 드롭다운 메뉴</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS%E2%80%90-%EB%82%B4-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95">내 동네 설정</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0">카테고리 필터</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8%ED%99%94%EB%A9%B4">상품 상세화면</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%83%81%ED%92%88%EB%93%B1%EB%A1%9D">상품 등록</li>
