@@ -2,7 +2,7 @@
 
 <img width="370" alt="스크린샷 2023-09-19 오후 9 16 48" src="https://github.com/masters2023-2nd-project-05/second-hand/assets/88966578/3d6fb14d-f34d-45e2-a51f-8b4595ab930e">
 
-### 1. 🔗 [`동네설정 드롭다운 메뉴`](https://github.com/masters2023-2nd-project-05/second-hand/wiki/1.-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95-%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4)
+### 1. 🔗 [`내 동네 설정`](https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS%E2%80%90-%EB%82%B4-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95)
 
 
 ***
