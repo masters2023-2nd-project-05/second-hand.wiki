@@ -37,7 +37,7 @@
           </ul>
         <li>관심목록</li>
         <ul>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/1.-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95-%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4">카테고리</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EA%B4%80%EC%8B%AC%EB%AA%A9%EB%A1%9D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC">카테고리</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EA%B4%80%EC%8B%AC%EB%AA%A9%EB%A1%9D-%EB%93%B1%EB%A1%9D---%ED%95%B4%EC%A0%9C">관심목록 등록/해제</li>
           </ul>
         <li>채팅</li>
