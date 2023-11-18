@@ -47,11 +47,10 @@
           </ul>
         <li>내 계정</li>
         <ul>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/1.-%EB%8F%99%EB%84%A4-%EC%84%A4%EC%A0%95-%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4">아이디 입력</li>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0">일반 로그인</li>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0">깃헙 로그인</li>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0">회원가입</li>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0">로그아웃</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EC%9D%BC%EB%B0%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8">일반 로그인</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90github-%EB%A1%9C%EA%B7%B8%EC%9D%B8">깃헙 로그인</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85">회원가입</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83">로그아웃</li>
           </ul>
       </ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/"></li>
