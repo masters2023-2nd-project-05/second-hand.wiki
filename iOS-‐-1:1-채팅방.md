@@ -8,3 +8,4 @@
 
 ## ✒️ Description 
 - 상대방과 1:1 채팅을 할 수 있는 채팅방입니다. 
+- connect -> subscribe 이후, 서버로부터 수신되는 메세지(published message)를 받으면 , 말풍선으로 보여줍니다.  
