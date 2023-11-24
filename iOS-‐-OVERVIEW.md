@@ -23,6 +23,6 @@
   <img src="https://github.com/masters2023-2nd-project-05/second-hand/assets/88966578/7c10517d-0e72-4c09-8de8-cc4a0fffedea" alt="Project Screenshot">
 </p>
 
-<p align="center">이 프로젝트는 주로 학습과 경험을 목적으로 개발된 중고 물품 거래 플랫폼 어플리케이션입니다. </p>
-<p align="center">이 프로젝트는 당근마켓을 기반하여 지역 주민들 간의 중고 물품 거래를 쉽게 할 수 있게 돕는 것을 목표로 하며, 실전 프로젝트 경험과 기술 스킬을 향상시키는데 중점을 두고 있습니다.</p>
+**<p align="center"> FiveHands는 간단하고 직관적인 인터페이스로 중고상품을 손쉽게 등록하고 실시간 채팅을 통해 거래할 수 있는 기능을 제공합니다.</p>**
+**<p align="center"> 지금 Fivehands를 방문하고, 간단한 회원가입을 통해 지역 기반으로 동네 주민들과 가깝고 따뜻한 거래를 경험해보세요! </p>**
 
