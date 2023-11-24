@@ -6,10 +6,15 @@
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-domain">도메인 설계</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-endpoint">API 설계</li>
     <li><a href="https://documenter.getpostman.com/view/27928775/2s9Y5Wy4Jc">API Docs</li>
-    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-functions">주요 기능</li>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/DB-%EB%AA%A8%EB%8D%B8%EB%A7%81">DB모델링</li>
+    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-functions">주요 기능</li>
+      <ul>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-function1">주요기능 1</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-function2">주요기능 2</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-function3">주요기능 3</li>
 <!-- <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/blogs">이슈사항</li> -->
-  </ul>
+     </ul>
+   </ul>
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Front-end">FE</h2>
   <ul>
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/FE-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0">Ground Rule</li>
