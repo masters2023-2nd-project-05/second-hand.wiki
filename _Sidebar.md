@@ -53,7 +53,6 @@
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/iOS-%E2%80%90-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83">로그아웃</li>
           </ul>
       </ul>
-    <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/"></li>
   </ul>
 
 <h2><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/Dayily-Scrum">☀️ Daily Scrum</a></h2>
