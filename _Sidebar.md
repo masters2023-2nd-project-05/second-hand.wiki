@@ -10,7 +10,7 @@
     <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-functions">주요 기능</li>
       <ul>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-function1">1. 회원가입/회원 인증 절차</li>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/[be-function2](https://github.com/masters2023-2nd-project-05/second-hand/wiki/BE-%E2%80%90-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-2.-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85-%EC%95%8C%EB%9E%8C)">2. 실시간 채팅/알람</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/BE-%E2%80%90-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-2.-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85-%EC%95%8C%EB%9E%8C">2. 실시간 채팅/알람</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-function3">주요기능 3</li>
 <!-- <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/blogs">이슈사항</li> -->
      </ul>
