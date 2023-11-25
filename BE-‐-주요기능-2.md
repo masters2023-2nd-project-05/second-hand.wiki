@@ -1,10 +1,11 @@
+# 실시간 채팅 알람
 - 실시간 채팅을 하기 위해서 STOMP 프로토콜과 Redis Pub/Sub 을 활용하여 채팅 기능을 구현하였습니다.
 - CONNECT 요청마다 사용자 정보를 `Authorization` header에서 추출하여 인증을 합니다.
 - Web Socket 연결 중에 예외 발생 시, 해당 연결은 Disconnect 되고 처음부터 다시 연결 시도를 해야합니다.
   - 예외 발생 경우 : stomp 구조에 맞지 않은 요청 / 인증되지 않은 사용자 / end point 오류
 - 영구적인 저장이 필요없는 채팅방 참여자 접속 상태 정보는 캐시로 저장되어 쓰이고, 영구적인 저장이 필요한 채팅방 정보와 메시지는 데이터베이스에 저장합니다.
 
-#### 채팅 흐름 Sequence Diagram
+## 채팅 흐름 Sequence Diagram
 
 ```mermaid
 sequenceDiagram
@@ -51,7 +52,7 @@ sequenceDiagram
     end
 ```
 
-#### 채팅 알람 Sequence Diagram
+## 채팅 알람 Sequence Diagram
 
 - 사용자가 WebSocket 연결이 끊겨도 채팅 알람을 받기 위해 SSE를 활용하여 채팅 알람 기능을 구현하였습니다.
 ```mermaid
