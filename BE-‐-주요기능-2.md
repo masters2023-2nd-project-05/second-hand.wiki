@@ -53,8 +53,9 @@ sequenceDiagram
 ```
 
 ## 채팅 알람 Sequence Diagram
+- 사용자가 WebSocket 연결이 끊겨도 채팅 알람을 받기 위해 채팅 알람 기능을 구현하였습니다.
+- SSE을 통해 HTTP 프로토콜 일정시간 단방향 통신을 할 수 있습니다.
 
-- 사용자가 WebSocket 연결이 끊겨도 채팅 알람을 받기 위해 SSE를 활용하여 채팅 알람 기능을 구현하였습니다.
 ```mermaid
 sequenceDiagram
     participant User
