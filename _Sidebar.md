@@ -11,7 +11,7 @@
       <ul>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/BE-%E2%80%90-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-1">1. 회원가입/회원 인증 절차</li>
             <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/BE-%E2%80%90-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-2">2. 실시간 채팅/알람</li>
-            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/be-function3">주요기능 3</li>
+            <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/BE-%E2%80%90-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-3">3. 상품 조회수 집계</li>
 <!-- <li><a href="https://github.com/masters2023-2nd-project-05/second-hand/wiki/blogs">이슈사항</li> -->
      </ul>
    </ul>
